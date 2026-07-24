@@ -87,7 +87,7 @@
     "terser": "^5.16.6",
     "webpack": "^5.76.0",
     "webpack-bundle-analyzer": "^4.8.0",
-    "webpack-dev-server": "4.11.1",
+    "webpack-dev-server": "5.2.6",
     "webpack-node-externals": "^3.0.0",
     "worker-loader": "^3.0.8"
   },
